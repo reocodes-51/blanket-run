@@ -244,4 +244,4 @@ The team reviewed, tested, and deployed all code.
 
 ## Team
 
-Built by `bstar042005` and `reocodes-51`.
+Built by Bhavya and Rajyavardhan.
